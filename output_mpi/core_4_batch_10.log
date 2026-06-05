@@ -1,0 +1,880 @@
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 0] batch 0 chargé, shape = (250000, 10)
+[rank 2] batch 0 chargé, shape = (250000, 10)
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 7 chargé, shape = (250000, 10)
+[rank 3] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.5205436399999996
+Temps de calcul DMD = 0.019683397999997965
+Temps de calcul de la SVD= 2.5008563020000008
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 2] batch 0 chargé, shape = (250000, 10)
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 5 chargé, shape = (250000, 10)
+[rank 1] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 7 chargé, shape = (250000, 10)
+[rank 3] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 9 chargé, shape = (250000, 10)
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.553930233000001
+Temps de calcul DMD = 0.018641162000001543
+Temps de calcul de la SVD= 2.5352852309999996
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 3] batch 0 chargé, shape = (250000, 10)
+[rank 1] batch 0 chargé, shape = (250000, 10)
+[rank 2] batch 0 chargé, shape = (250000, 10)
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+[rank 1] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 7 chargé, shape = (250000, 10)
+[rank 1] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.536514768
+Temps de calcul DMD = 0.018793312999999756
+Temps de calcul de la SVD= 2.517717115
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.534388545999999
+Temps de calcul DMD = 0.018839823000000422
+Temps de calcul de la SVD= 2.515544663000002
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 2] batch 0 chargé, shape = (250000, 10)
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 5 chargé, shape = (250000, 10)
+[rank 2] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.529939601999999
+Temps de calcul DMD = 0.023393698999999657
+Temps de calcul de la SVD= 2.506541243000001
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 3 chargé, shape = (250000, 10)
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 7 chargé, shape = (250000, 10)
+[rank 1] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 8 chargé, shape = (250000, 10)
+[rank 3] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.5236346469999997
+Temps de calcul DMD = 0.02174535900000052
+Temps de calcul de la SVD= 2.5018855880000004
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 0 chargé, shape = (250000, 10)
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 1 chargé, shape = (250000, 10)
+[rank 3] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 3 chargé, shape = (250000, 10)
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 4 chargé, shape = (250000, 10)
+[rank 3] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 5 chargé, shape = (250000, 10)
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 6 chargé, shape = (250000, 10)
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.527822240999999
+Temps de calcul DMD = 0.019621877999998816
+Temps de calcul de la SVD= 2.508196032999999
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+Nombre total de batches détectés : 10
+Nombre de batches utilisés        : 10
+[rank 2] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 0] batch 0 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+la taille de qlocal (250000, 10)
+la taille de Ur (10, 10)
+[rank 0] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 1 chargé, shape = (250000, 10)
+[rank 1] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 1 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 2 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 3 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 4 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 5 chargé, shape = (250000, 10)
+[rank 3] batch 5 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 6 chargé, shape = (250000, 10)
+[rank 3] batch 6 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 7 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 8 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+[rank 0] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 3] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 2] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+[rank 1] batch 9 chargé, shape = (250000, 10)
+la taille de A ================================= float32
+la taille de Vr = (20, 10)
+la taille de A_tild (10, 10)
+la taille de u_local est  (250000, 10)
+
+==============================================
+Temps du calcul Totale = 2.497924306
+Temps de calcul DMD = 0.019129375000002113
+Temps de calcul de la SVD= 2.4787908309999995
+==============================================
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)
+la taille de u_local est  (250000, 10)

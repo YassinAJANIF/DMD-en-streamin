@@ -1,0 +1,102 @@
+Comparaison rigoureuse des valeurs propres DMD
+=============================================
+
+Fichier incrémental : /home/yaajanif/Projet_test/output_mpi/khrti/lamda.npy
+Fichier classique   : /home/yaajanif/Projet_test/DMD_troncated/lambda_dmd.npy
+Nb incrémental      : 15
+Nb classique        : 15
+Appariement         : optimal global (algorithme hongrois)
+
+Paires appariées
+----------------
+Paire  0 : idx_inc=8, idx_cls=8
+   lambda_inc      = (0.9999998764797497+0j)
+   lambda_cls      = (0.99999987250547+0j)
+   erreur absolue  = 3.9742797941499930e-09
+   erreur relative = 3.9742802850540885e-09
+Paire  1 : idx_inc=9, idx_cls=9
+   lambda_inc      = (0.9784782490497624+0.20634952484273553j)
+   lambda_cls      = (0.9784782124687952+0.20634963197064957j)
+   erreur absolue  = 1.1320140075027971e-07
+   erreur relative = 1.1320141148934089e-07
+Paire  2 : idx_inc=10, idx_cls=10
+   lambda_inc      = (0.9784782490497624-0.20634952484273553j)
+   lambda_cls      = (0.9784782124687952-0.20634963197064957j)
+   erreur absolue  = 1.1320140075027971e-07
+   erreur relative = 1.1320141148934089e-07
+Paire  3 : idx_inc=11, idx_cls=11
+   lambda_inc      = (0.9148428099564185+0.4038194774250297j)
+   lambda_cls      = (0.9148425626496212+0.40381939798796224j)
+   erreur absolue  = 2.5975161157758642e-07
+   erreur relative = 2.5975063267322491e-07
+Paire  4 : idx_inc=12, idx_cls=12
+   lambda_inc      = (0.9148428099564185-0.4038194774250297j)
+   lambda_cls      = (0.9148425626496212-0.40381939798796224j)
+   erreur absolue  = 2.5975161157758642e-07
+   erreur relative = 2.5975063267322491e-07
+Paire  5 : idx_inc=13, idx_cls=13
+   lambda_inc      = (0.8118234513934899+0.5839066975150929j)
+   lambda_cls      = (0.8118226257633973+0.5839055215530953j)
+   erreur absolue  = 1.4368547838283994e-06
+   erreur relative = 1.4368516603782080e-06
+Paire  6 : idx_inc=14, idx_cls=14
+   lambda_inc      = (0.8118234513934899-0.5839066975150929j)
+   lambda_cls      = (0.8118226257633973-0.5839055215530953j)
+   erreur absolue  = 1.4368547838283994e-06
+   erreur relative = 1.4368516603782080e-06
+Paire  7 : idx_inc=6, idx_cls=6
+   lambda_inc      = (0.6738544829041762+0.7388524155371667j)
+   lambda_cls      = (0.6738515953362286+0.738850997174107j)
+   erreur absolue  = 3.2171108810462722e-06
+   erreur relative = 3.2171386192141249e-06
+Paire  8 : idx_inc=7, idx_cls=7
+   lambda_inc      = (0.6738544829041762-0.7388524155371667j)
+   lambda_cls      = (0.6738515953362286-0.738850997174107j)
+   erreur absolue  = 3.2171108810462722e-06
+   erreur relative = 3.2171386192141249e-06
+Paire  9 : idx_inc=4, idx_cls=4
+   lambda_inc      = (0.5069074012536811+0.8619996025642099j)
+   lambda_cls      = (0.5068886139831761+0.8620011192531504j)
+   erreur absolue  = 1.8848391930587529e-05
+   erreur relative = 1.8848406742928401e-05
+Paire 10 : idx_inc=5, idx_cls=5
+   lambda_inc      = (0.5069074012536811-0.8619996025642099j)
+   lambda_cls      = (0.5068886139831761-0.8620011192531504j)
+   erreur absolue  = 1.8848391930587529e-05
+   erreur relative = 1.8848406742928401e-05
+Paire 11 : idx_inc=2, idx_cls=2
+   lambda_inc      = (0.3181106965903207+0.9480583869500314j)
+   lambda_cls      = (0.3180923159623649+0.9480297025908871j)
+   erreur absolue  = 3.4068166131543241e-05
+   erreur relative = 3.4068010775781309e-05
+Paire 12 : idx_inc=3, idx_cls=3
+   lambda_inc      = (0.3181106965903207-0.9480583869500314j)
+   lambda_cls      = (0.3180923159623649-0.9480297025908871j)
+   erreur absolue  = 3.4068166131543241e-05
+   erreur relative = 3.4068010775781309e-05
+Paire 13 : idx_inc=0, idx_cls=0
+   lambda_inc      = (0.11582343593970171+0.9933363839668732j)
+   lambda_cls      = (0.11560019373096297+0.9931871095961611j)
+   erreur absolue  = 2.6855152487752318e-04
+   erreur relative = 2.6853377000821512e-04
+Paire 14 : idx_inc=1, idx_cls=1
+   lambda_inc      = (0.11582343593970171-0.9933363839668732j)
+   lambda_cls      = (0.11560019373096297-0.9931871095961611j)
+   erreur absolue  = 2.6855152487752318e-04
+   erreur relative = 2.6853377000821512e-04
+
+Statistiques globales sur les paires appariées
+----------------------------------------------
+Nombre de paires appariées = 15
+Erreur absolue min   = 3.9742797941499930e-09
+Erreur absolue mean  = 4.3532931834233808e-05
+Erreur absolue max   = 2.6855152487752318e-04
+Erreur relative min  = 3.9742802850540885e-09
+Erreur relative mean = 4.3530548932109639e-05
+Erreur relative max  = 2.6853377000821512e-04
+
+Valeurs propres non appariées
+-----------------------------
+Non appariées côté incrémental : 0
+
+Non appariées côté classique   : 0
