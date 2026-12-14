@@ -7,3 +7,10 @@ venv/
 *.npy
 *.npz
 *.swp
+# Vim swap files
+*.swp
+*.swo
+*.swn
+*.swm
+*.swl
+*.sw?
