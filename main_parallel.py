@@ -113,7 +113,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 try:
-    from parallel_svd.incrementale_svd_mpi_oi  import SVD_MPI
+    from parallel_DMD.incrementale_dmd_mpi_oi  import SVD_MPI
 except Exception as exc:
     if rank == 0:
         print(
