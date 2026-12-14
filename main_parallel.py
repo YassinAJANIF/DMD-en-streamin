@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 """
-Calcul parallèle SVD/DMD sur données CENTRÉES à partir de fichiers HDF5 :
+Calcul parallèle SVD/DMD à partir de fichiers HDF5 :
 
     Batch_0.h5
     Batch_1.h5
@@ -11,17 +11,16 @@ Calcul parallèle SVD/DMD sur données CENTRÉES à partir de fichiers HDF5 :
 
 Chaque fichier doit contenir le dataset :
 
-    /Rho       shape = (nombre_global_de_DOF, nombre_de_snapshots_du_batch)
+    /Prsr_d    shape = (nombre_global_de_DOF, nombre_de_snapshots_du_batch)
 
 Exemple :
-    /Rho       shape = (480920400, 20)
+    /Prsr_d    shape = (480920400, 20)
 
 Principe :
     - tous les rangs MPI ouvrent le même fichier HDF5 ;
     - chaque rang lit uniquement une tranche de lignes ;
-    - chaque rang lit sa portion de rho_mean.h5 et la soustrait à toutes ses colonnes ;
-    - le premier batch CENTRÉ est envoyé à SVD.initialize() ;
-    - les suivants, eux aussi CENTRÉS, sont envoyés à SVD.incorporate_data() ;
+    - le premier batch est envoyé à SVD.initialize() ;
+    - les suivants sont envoyés à SVD.incorporate_data() ;
     - la DMD est ensuite calculée ;
     - les modes DMD distribués sont écrits en HDF5 parallèle.
 
@@ -63,23 +62,15 @@ size = comm.Get_size()
 
 # Répertoire contenant Batch_0.h5, Batch_1.h5, ...
 DATA_DIR = Path(
-    "/lustre/fsn1/projects/rech/bcs/uiq75ho/Density_khrti/All_batch"
+    "/lustre/fsn1/projects/rech/bcs/uiq75ho/Density_khrti/resultats"
 )
 
 # Nom du dataset dans chaque fichier HDF5.
 DATASET_NAME = "Rho"
 
-# Champ moyen déjà calculé.
-# Chaque rang MPI lira uniquement la même tranche de lignes que celle
-# qui lui est attribuée dans les batches.
-MEAN_FILE = Path(
-    "/lustre/fsn1/projects/rech/bcs/uiq75ho/Density_khrti/All_batch/rho_mean.h5"
-)
-MEAN_DATASET_NAME = "Rho_mean"
-
-# Répertoire de sortie des résultats DMD calculés sur les données centrées.
+# Répertoire de sortie.
 RESULTS_DIR = Path(
-   "/lustre/fsn1/projects/rech/bcs/uiq75ho/Density_khrti/All_batch/resultats"
+    "/lustre/fsn1/projects/rech/bcs/uiq75ho/Density_khrti/resultats/resultat_sans_centrage"
 )
 
 # Fichier HDF5 contenant les modes DMD distribués.
@@ -87,15 +78,15 @@ DMD_MODES_FILE = RESULTS_DIR / "Phi_DMD.h5"
 DMD_MODES_DATASET = "Phi"
 
 # Paramètres de la SVD incrémentale.
-K = 20  #None
+K = None
 FORGETTING_FACTOR = 1.0
-LOW_RANK = True
+LOW_RANK = False
 
 # Rang adaptatif.
-ADAPTIVE_RANK = False #True
+ADAPTIVE_RANK = True
 MIN_RANK = 5
-ENERGY_FRACTION = 0.999
-MAX_RANK =20
+ENERGY_FRACTION = 0.99999
+MAX_RANK = 30
 
 # Nombre de batches à utiliser.
 # None : utiliser tous les batches détectés.
@@ -287,131 +278,6 @@ def inspect_first_batch(batch_file: str, dataset_name: str):
 
     metadata = comm.bcast(metadata, root=0)
     return metadata
-
-
-def inspect_mean_file(mean_file: Path, dataset_name: str, expected_global_rows: int):
-    """Vérifie le fichier de moyenne sur le rang 0 puis diffuse ses métadonnées."""
-    metadata = None
-
-    if rank == 0:
-        if not mean_file.is_file():
-            raise FileNotFoundError(
-                f"Fichier de moyenne introuvable : {mean_file}"
-            )
-
-        with h5py.File(mean_file, "r") as h5file:
-            if dataset_name not in h5file:
-                raise KeyError(
-                    f"Dataset '/{dataset_name}' absent de {mean_file}. "
-                    f"Objets disponibles : {list(h5file.keys())}"
-                )
-
-            dataset = h5file[dataset_name]
-
-            valid_shape = (
-                dataset.ndim == 1
-                or (dataset.ndim == 2 and dataset.shape[1] == 1)
-            )
-            if not valid_shape:
-                raise ValueError(
-                    f"Le champ moyen doit avoir la forme (N,) ou (N,1), "
-                    f"mais sa forme est {dataset.shape}."
-                )
-
-            mean_rows = int(dataset.shape[0])
-            if mean_rows != expected_global_rows:
-                raise ValueError(
-                    f"Taille du champ moyen incompatible : "
-                    f"{mean_rows} lignes au lieu de {expected_global_rows}."
-                )
-
-            metadata = {
-                "shape": tuple(int(v) for v in dataset.shape),
-                "dtype": str(dataset.dtype),
-            }
-
-    return comm.bcast(metadata, root=0)
-
-
-def read_local_mean_slice(
-    mean_file: Path,
-    dataset_name: str,
-    expected_global_rows: int,
-    start: int,
-    stop: int,
-):
-    """
-    Lit en parallèle uniquement la portion locale du champ moyen.
-
-    Aucun rang ne charge le champ moyen global. Chaque rang lit exactement
-    mean[start:stop], cohérent avec sa partition spatiale des batches.
-    """
-    with h5py.File(
-        mean_file,
-        "r",
-        driver="mpio",
-        comm=comm,
-    ) as h5file:
-        if dataset_name not in h5file:
-            raise KeyError(
-                f"[rang {rank}] Dataset '/{dataset_name}' absent de {mean_file}."
-            )
-
-        dataset = h5file[dataset_name]
-
-        if int(dataset.shape[0]) != expected_global_rows:
-            raise ValueError(
-                f"[rang {rank}] Taille du champ moyen incompatible : "
-                f"{dataset.shape[0]} au lieu de {expected_global_rows}."
-            )
-
-        if dataset.ndim == 1:
-            local_mean = dataset[start:stop]
-        elif dataset.ndim == 2 and dataset.shape[1] == 1:
-            local_mean = dataset[start:stop, 0]
-        else:
-            raise ValueError(
-                f"[rang {rank}] Forme du champ moyen non supportée : "
-                f"{dataset.shape}."
-            )
-
-    return np.ascontiguousarray(np.asarray(local_mean).reshape(-1))
-
-
-def center_local_batch(local_data: np.ndarray, local_mean: np.ndarray):
-    """
-    Centre localement toutes les colonnes du batch : X'_i = X_i - mean.
-
-    local_data : (local_rows, n_snapshots_batch)
-    local_mean : (local_rows,)
-    """
-    local_data = np.asarray(local_data)
-    local_mean = np.asarray(local_mean).reshape(-1)
-
-    if local_data.shape[0] != local_mean.size:
-        raise ValueError(
-            f"[rang {rank}] Dimensions incompatibles pour le centrage : "
-            f"local_data={local_data.shape}, local_mean={local_mean.shape}."
-        )
-
-    # On garantit un type permettant la soustraction sans perte/cast interdit.
-    centered_dtype = np.result_type(local_data.dtype, local_mean.dtype)
-    if not (
-        np.issubdtype(centered_dtype, np.floating)
-        or np.issubdtype(centered_dtype, np.complexfloating)
-    ):
-        centered_dtype = np.float64
-
-    if local_data.dtype != centered_dtype:
-        local_data = np.asarray(local_data, dtype=centered_dtype)
-
-    mean_for_subtraction = np.asarray(local_mean, dtype=centered_dtype)
-
-    # Broadcasting : la même moyenne spatiale locale est soustraite
-    # de chacune des colonnes/snapshots du batch.
-    local_data -= mean_for_subtraction[:, None]
-
-    return np.ascontiguousarray(local_data)
 
 
 def read_local_hdf5_slice(
@@ -822,9 +688,6 @@ def save_root_results(svd, amplitudes, output_dir: Path, elapsed_time: float) ->
         "dmd_modes_dataset": DMD_MODES_DATASET,
         "amplitudes_file": str(output_dir / "b.npy"),
         "amplitude_method": "parallel_TSQR",
-        "data_centered": True,
-        "mean_file": str(MEAN_FILE),
-        "mean_dataset": MEAN_DATASET_NAME,
     }
 
     with open(output_dir / "run_metadata.json", "w", encoding="utf-8") as stream:
@@ -883,29 +746,6 @@ def main() -> None:
         global_rows
     )
 
-    # --------------------------------------------------------
-    # Vérification et lecture DISTRIBUÉE du champ moyen
-    # --------------------------------------------------------
-    mean_metadata = inspect_mean_file(
-        MEAN_FILE,
-        MEAN_DATASET_NAME,
-        global_rows,
-    )
-
-    local_mean = read_local_mean_slice(
-        mean_file=MEAN_FILE,
-        dataset_name=MEAN_DATASET_NAME,
-        expected_global_rows=global_rows,
-        start=start,
-        stop=stop,
-    )
-
-    if local_mean.size != local_rows:
-        abort_all(
-            f"Taille locale du champ moyen incorrecte sur le rang {rank} : "
-            f"{local_mean.size}, attendue {local_rows}."
-        )
-
     if rank == 0:
         print("==============================================")
         print("Configuration des données")
@@ -915,10 +755,6 @@ def main() -> None:
         print(f"Colonnes du premier batch    : {first_batch_columns}")
         print(f"Type stocké dans le fichier  : {first_metadata['dtype']}")
         print(f"Nombre de rangs MPI          : {size}")
-        print(f"Fichier de moyenne           : {MEAN_FILE}")
-        print(f"Dataset de moyenne           : /{MEAN_DATASET_NAME}")
-        print(f"Forme de la moyenne          : {mean_metadata['shape']}")
-        print(f"Type de la moyenne           : {mean_metadata['dtype']}")
         print(f"Minimum de lignes par rang   : {int(counts.min())}")
         print(f"Maximum de lignes par rang   : {int(counts.max())}")
         print("==============================================\n", flush=True)
@@ -971,26 +807,13 @@ def main() -> None:
             output_dtype=READ_DTYPE,
         )
 
-        # ----------------------------------------------------
-        # CENTRAGE PARALLÈLE DU BATCH
-        #
-        # Chaque rang possède :
-        #   local_data : [ses lignes spatiales, toutes les colonnes du batch]
-        #   local_mean : [les mêmes lignes spatiales]
-        #
-        # On effectue donc localement :
-        #   X'_local = X_local - mean_local[:, None]
-        # avant tout appel à la SVD.
-        # ----------------------------------------------------
-        local_data = center_local_batch(local_data, local_mean)
-
         total_snapshots += int(batch_columns)
 
         print(
             f"[rang {rank:04d}] "
             f"batch={batch_number}, "
             f"position={batch_position + 1}/{len(batch_files)}, "
-            f"shape_locale_centree={local_data.shape}, "
+            f"shape_locale={local_data.shape}, "
             f"dtype={local_data.dtype}",
             flush=True,
         )
@@ -1042,22 +865,8 @@ def main() -> None:
         output_dtype=READ_DTYPE,
     )
 
-    # IMPORTANT : les modes DMD ont été calculés sur les fluctuations.
-    # Les amplitudes b doivent donc être calculées avec le premier snapshot
-    # centré x1' = x1 - mean, et non avec le champ total.
-    x1_dtype = np.result_type(x1_local.dtype, local_mean.dtype)
-    if not (
-        np.issubdtype(x1_dtype, np.floating)
-        or np.issubdtype(x1_dtype, np.complexfloating)
-    ):
-        x1_dtype = np.float64
-
-    x1_local = np.asarray(x1_local, dtype=x1_dtype)
-    x1_local -= np.asarray(local_mean, dtype=x1_dtype)
-    x1_local = np.ascontiguousarray(x1_local)
-
     print(
-        f"[rang {rank:04d}] x1_local CENTRÉ : "
+        f"[rang {rank:04d}] x1_local : "
         f"shape={x1_local.shape}, dtype={x1_local.dtype}",
         flush=True,
     )
@@ -1125,4 +934,3 @@ if __name__ == "__main__":
 
         # Abort évite que les autres rangs restent bloqués dans un collectif.
         comm.Abort(1)
-
