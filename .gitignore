@@ -6,3 +6,4 @@ venv/
 *.hdf5
 *.npy
 *.npz
+*.swp
