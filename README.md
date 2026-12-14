@@ -1,13 +1,19 @@
 # Parallel Streaming DMD
-
 <p align="center">
-  <img src="figs/Schéma_DMD.png" alt="Parallel Streaming DMD" width="500"/>
+  <img src="figs/Schéma_DMD.png"
+       alt="Parallel Streaming DMD"
+       width="500"/>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/Python-MPI%20%7" alt="Python MPI"/>
-  <img src="https://img.shields.io/badge/Computing-Multi--CPU -orange" alt="Multi-CPU Computing"/>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-green.svg"
+         alt="MIT License"/>
+  </a>
+  <img src="https://img.shields.io/badge/Python-MPI-blue"
+       alt="Python MPI"/>
+  <img src="https://img.shields.io/badge/Computing-Multi--CPU-orange"
+       alt="Multi-CPU Computing"/>
 </p>
 
 ## Table of Contents
