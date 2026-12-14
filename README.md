@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/Python-MPI%20%7C%20CuPy-blue" alt="Python MPI"/>
+  <img src="https://img.shields.io/badge/Python-MPI%20%7" alt="Python MPI"/>
   <img src="https://img.shields.io/badge/Computing-Multi--CPU -orange" alt="Multi-CPU Computing"/>
 </p>
 
@@ -28,7 +28,7 @@
 
 The objective is to enable the analysis of datasets that are too large to fit entirely into memory by combining streaming data processing with parallel computing techniques.
 
-The project focuses on high-performance computing (HPC) environments and GPU-accelerated systems.
+
 
 ## Features
 
