@@ -1,4 +1,8 @@
-*.npy
-*.h5
-*.dat
 __pycache__/
+*.pyc
+.venv/
+venv/
+*.h5
+*.hdf5
+*.npy
+*.npz
