@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"/></a>
-  <img src="https://img.shields.io/badge/Python-MPI%20%7C%20CuPy-blue" alt="Python MPI CuPy"/>
-  <img src="https://img.shields.io/badge/Computing-Multi--GPU-orange" alt="Multi-GPU Computing"/>
+  <img src="https://img.shields.io/badge/Python-MPI%20%7C%20CuPy-blue" alt="Python MPI"/>
+  <img src="https://img.shields.io/badge/Computing-Multi--CPU -orange" alt="Multi-CPU Computing"/>
 </p>
 
 ## Table of Contents
@@ -38,8 +38,6 @@ The project aims to provide the following capabilities:
 
 2. **Parallel Computing:** Distribution of computational tasks across multiple processes using MPI through the `mpi4py` Python interface.
 
-3. **GPU Acceleration:** Use of CuPy for GPU-accelerated linear algebra operations.
-
 4. **Large-Scale Data Processing:** Support for processing large simulation datasets in HPC environments.
 
 ## Requirements
@@ -49,9 +47,7 @@ The main software dependencies include:
 - Python
 - NumPy
 - mpi4py
-- CuPy
 - A compatible MPI implementation, such as Open MPI or MPICH
-- NVIDIA CUDA Toolkit and compatible NVIDIA drivers, as required by the chosen CuPy installation
 
 ## Installation
 
@@ -77,16 +73,6 @@ Install the required Python packages using versions compatible with your HPC env
 pip install numpy mpi4py
 ```
 
-Install CuPy according to the CUDA version available on your system.
-
-For example, for a compatible CUDA 12.x environment:
-
-```bash
-pip install cupy-cuda12x
-```
-
-On HPC clusters, it may be preferable to compile `mpi4py` against the MPI implementation provided by the system.
-
 ## Preprocessing
 
 Input simulation data must be organized into a suitable snapshot matrix before applying DMD.
@@ -109,9 +95,7 @@ Replace `your_script.py` with the actual entry-point script of the project.
 
 The implementation should be validated by comparing its results with a reference DMD implementation and evaluating reconstruction accuracy and computational performance.
 
-## References
-
-Relevant references for streaming DMD, parallel algorithms, and GPU-accelerated linear algebra will be listed here.
+## Reference
 
 ## License
 
